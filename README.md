@@ -32,11 +32,19 @@ Si usa otro antivirus, no toca nada. Nunca desinstala programas, borra exclusion
 
 ## Límites
 
-- **Todavía falta probarlo en una PC real.** Se probó con un Windows imitado (`pruebas/`).
+- Se probó en una PC con Windows y con un Windows imitado (`pruebas/`). Todavía son pocos equipos: si algo falla, avise en **Issues**.
 - La lista de programas es corta y tiene fecha: `apps-de-riesgo.psd1`. **No reemplaza un escáner de vulnerabilidades.**
 - No busca virus. Si sospecha de uno, haga un examen completo desde Seguridad de Windows.
 - No lo use en equipos del trabajo: los administra la empresa.
 
-Proyecto personal, basado en documentación pública. No representa a Microsoft ni a mi empleador.
+## Fuentes
+
+Usa solo información pública:
+
+- [Ajustes de Microsoft Defender](https://learn.microsoft.com/en-us/powershell/module/defender/set-mppreference)
+- [Fin de soporte de Office 2016 y 2019](https://www.microsoft.com/microsoft-365/office-2016-2019-end-of-support) y de [Office 2021](https://support.microsoft.com/en-us/office/system-requirements/end-of-support-for-office-2021)
+- Fallas de [WinRAR](https://asec.ahnlab.com/en/89550/) y [7-Zip](https://www.bleepingcomputer.com/news/security/update-now-7-zip-fixes-rce-flaw-exploitable-with-malicious-archives/amp/)
+
+Proyecto personal. No representa a Microsoft ni a mi empleador.
 
 Hecho con ayuda de Claude (Anthropic). Licencia [MIT](LICENSE).
