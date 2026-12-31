@@ -4,12 +4,33 @@ Le dice en palabras sencillas qué tan protegida está su PC con Windows y qué 
 
 Para mantener la PC al día, use también [actualizar-equipos](https://github.com/ricardovargasa2788/actualizar-equipos).
 
+## Así se ve
+
+![Animación de la revisión, paso a paso](imagenes/revisar.gif)
+
+*Es la salida real del programa con datos inventados.*
+
+## Qué gana
+
+- Sabe en un par de minutos si su PC está protegida, sin entrar a los menús de Windows.
+- Cada problema viene con qué hacer, en palabras sencillas y en orden de urgencia.
+- Se entera de programas viejos que conviene quitar o cambiar.
+- Activa los ajustes recomendados sin buscarlos uno por uno.
+
 ## Usarlo
 
 1. **Code** → **Download ZIP**. Haga clic derecho en el archivo → **Extraer todo**.
 2. Doble clic en **REVISAR SEGURIDAD.bat** y responda **Sí** al permiso. **No cambia nada.**
 3. Lea el resumen: primero lo urgente, luego lo importante y al final los consejos.
 4. Si recomienda ajustes del antivirus, abra **APLICAR RECOMENDACIONES.bat**. Le muestra qué va a activar y pregunta antes.
+
+### Qué esperar
+
+| Al terminar la revisión | Si aplica las recomendaciones |
+| --- | --- |
+| ![Resumen con lo que hay que corregir](imagenes/resumen.png) | ![Lista de ajustes, pregunta y confirmación](imagenes/aplicar.png) |
+
+También guarda el resultado en la carpeta **Registro seguridad** del Escritorio.
 
 ## Qué revisa
 
