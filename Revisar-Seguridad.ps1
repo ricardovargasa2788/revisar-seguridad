@@ -7,6 +7,7 @@
     Nunca desinstala programas, ni apaga protecciones, ni borra exclusiones.
 #>
 param([switch]$Aplicar)
+$Version = '0.1.0'
 $ErrorActionPreference = 'Stop'
 
 $hallazgos = [System.Collections.Generic.List[object]]::new()
@@ -26,6 +27,7 @@ $log = Join-Path $carpeta ('Seguridad_{0}.txt' -f (Get-Date -Format 'yyyy-MM-dd_
 $null = Start-Transcript -Path $log -Force
 Write-Host "`nREVISIÓN DE SEGURIDAD" -ForegroundColor White
 if (-not $Aplicar) { Write-Host 'Solo revisa. No cambia nada.' }
+Write-Host "Versión $Version. Las nuevas salen en github.com/ricardovargasa2788/revisar-seguridad/releases"
 
 # ---------------------------------------------------------------- 1. Antivirus
 Paso '1/4 Antivirus'

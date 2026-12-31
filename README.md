@@ -19,7 +19,7 @@ Para mantener la PC al día, use también [actualizar-equipos](https://github.co
 
 ## Usarlo
 
-1. **Code** → **Download ZIP**. Haga clic derecho en el archivo → **Extraer todo**.
+1. Descargue la **[última versión](https://github.com/ricardovargasa2788/revisar-seguridad/releases/latest/download/revisar-seguridad.zip)**. Haga clic derecho en el archivo → **Extraer todo**.
 2. Doble clic en **REVISAR SEGURIDAD.bat** y responda **Sí** al permiso. **No cambia nada.**
 3. Lea el resumen: primero lo urgente, luego lo importante y al final los consejos.
 4. Si recomienda ajustes del antivirus, abra **APLICAR RECOMENDACIONES.bat**. Le muestra qué va a activar y pregunta antes.
@@ -67,5 +67,7 @@ Usa solo información pública:
 - Fallas de [WinRAR](https://asec.ahnlab.com/en/89550/) y [7-Zip](https://www.bleepingcomputer.com/news/security/update-now-7-zip-fixes-rce-flaw-exploitable-with-malicious-archives/amp/)
 
 Proyecto personal. No representa a Microsoft ni a mi empleador.
+
+Vea qué cambió en cada versión en [CHANGELOG.md](CHANGELOG.md).
 
 Hecho con ayuda de Claude (Anthropic). Licencia [MIT](LICENSE).
