@@ -19,7 +19,7 @@ Para mantener la PC al día, use también [actualizar-equipos](https://github.co
 
 ## Usarlo
 
-1. Descargue la **[última versión](https://github.com/ricardovargasa2788/revisar-seguridad/releases/latest/download/revisar-seguridad.zip)**. Haga clic derecho en el archivo → **Extraer todo**.
+1. Descargue la **[última versión](https://github.com/ricardovargasa2788/revisar-seguridad/archive/refs/heads/main.zip)**. Haga clic derecho en el archivo → **Extraer todo**.
 2. Doble clic en **REVISAR SEGURIDAD.bat** y responda **Sí** al permiso. **No cambia nada.**
 3. Lea el resumen: primero lo urgente, luego lo importante y al final los consejos.
 4. Si recomienda ajustes del antivirus, abra **APLICAR RECOMENDACIONES.bat**. Le muestra qué va a activar y pregunta antes.
